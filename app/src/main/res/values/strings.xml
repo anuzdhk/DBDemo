@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">DBDemo</string>
+    <string name="hint_name">Name</string>
+    <string name="hint_address">Address</string>
+    <string name="btn_get_data">Get Data</string>
+    <string name="btn_add_company">Add Company</string>
+    <string name="btn_home">Home</string>
+    <string name="no_data">No records found</string>
+    <string name="title_companies">Companies</string>
+    <string name="menu_edit">Edit</string>
+    <string name="menu_delete">Delete</string>
+    <string name="dialog_edit_company">Edit Company</string>
+    <string name="btn_save">Save</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="msg_updated">Company updated</string>
+    <string name="msg_update_failed">Failed to update</string>
+    <string name="msg_deleted">ID %1$d Deleted</string>
+    <string name="msg_delete_failed">Failed to delete</string>
+</resources>
